@@ -1,0 +1,16 @@
+[
+  {
+    "firstName": "Тимур",
+    "lastName": "Левчук",
+    "birthDate": "2011-05-27",
+    "avatarImage": "timur-ava.jpg",
+    "gallery": ["./timur/190418-2329.jpg", "./timur/190418-2350.jpg", "./timur/P2234211.JPG"]
+  },
+  {
+    "firstName": "Артур",
+    "lastName": "Левчук",
+    "birthDate": "2014-12-09",
+    "avatarImage": "artur-ava.jpg",
+    "gallery": ["./artur/190712-2542.jpg", "./artur/20150515-2697.jpg", "./artur/20150515-2708.jpg"]
+  }
+]
